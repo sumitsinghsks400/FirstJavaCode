@@ -38,9 +38,15 @@ public class HelloThread  extends Thread{
  }
 
  class Hello {
-    public static void sayHello() {
-        System.out.println("Hello Thread  Methode Refrance ");
-    }
+     public static void sayHello() {
+         System.out.println("Hello Thread  Methode Refrance ");
+     }
+
+ }
+     class Hello1 {
+         public  void sayHello() {
+             System.out.println("Hello Thread  Methode Refrance ");
+         }
 
  }
 

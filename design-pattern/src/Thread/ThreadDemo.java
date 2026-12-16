@@ -15,12 +15,14 @@ public class ThreadDemo {
           HelloThread  h = new HelloThread();
           h.start();
 
-          HelloThread1 helloThread1 = new HelloThread1();
+          HelloThread helloThread1 = new HelloThread();
           Thread t1 = new Thread(helloThread1);
           t1.start();
 
           Thread meth= new Thread(Hello::sayHello);
           meth.start();
+
+          Thread hell= new Thread(new Hello1()::sayHello);
          // meth.join();
 
         System.out.println("Hello from main thread");

@@ -52,6 +52,6 @@ public class SynchroizedBlockAndKeyWordAndWithoutSynchronizes {
               count++;
           }
 
-          count++;
+        //  count++;
       }
   }

@@ -7,7 +7,7 @@ import java.util.stream.IntStream;
 
 public class FindEvenOddUsingTwoTHreadUsingJava8 {
     public static void main(String[] args) {
-        ExecutorService executorService= Executors.newFixedThreadPool(2);
+        ExecutorService executorService= Executors.newFixedThreadPool(4);
 
         IntStream.rangeClosed(1, 10).forEach(num -> {
 

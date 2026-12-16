@@ -21,6 +21,7 @@ public class StringReverse3 {
         StringBuffer sb= new StringBuffer();
 
        Stream.of(str).forEach(a->System.out.println(new StringBuffer(a).reverse()));
+
        System.out.println("--------xxxxxxxxxxxxxxxxvvxcvf----");
          StringBuilder  strRev= new StringBuilder();
          for(char i: s ){
@@ -112,17 +113,36 @@ System.out.println("---------------uuuuuuuuuuuuuuuu");
 
         char[] sssss = IntStream.range(0, ch.length)
                 .mapToObj(i -> ch[ch.length - 1 - i])
-                .collect(StringBuilder::new,
-                        StringBuilder::append,
-                        StringBuilder::append)
-                .toString()
-                .toCharArray();
+                .collect(StringBuilder::new, StringBuilder::append, StringBuilder::append).toString().toCharArray();
 
         System.out.println(sssss);
 
         String collect = Stream.of(s).map(String -> new StringBuilder(Arrays.toString(String)).reverse()).collect(Collectors.joining(",","[","]"));
         System.out.println(collect);
 
+        System.out.println("---------------------------------");
+
+        int arrs[]={1,2,3,4,5,6};
+
+        Stack<Integer> stack1= new Stack<>();
+        Arrays.stream(arrs).boxed().forEach(a->{
+            stack1.push(a);
+        });
+
+            while (!stack1.isEmpty()) {
+                System.out.print(stack1.pop() + " ");
+            }
+System.out.println("ttt");
+
+   String s1= "ABCD";
+   //Because StringBuffer constructors are:
+        //
+        //StringBuffer()
+        //StringBuffer(String str)
+        //StringBuffer(CharSequence seq)
+        //StringBuffer(int capacity)
+        //Stream.of() is a static factory method that creates a Stream from one or more objects.
+           Stream.of(s1).map(a->new StringBuffer(a).reverse()).forEach(System.out::print);
     }
 
 
