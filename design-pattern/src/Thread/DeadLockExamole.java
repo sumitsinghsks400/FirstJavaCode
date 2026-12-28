@@ -34,9 +34,6 @@ public class DeadLockExamole {
         thread2.start();
     }
 }
- class DeadLockDemo {
-    public static final String R1="hello";
-     public static final String R2="hi";
 
 
- }
+

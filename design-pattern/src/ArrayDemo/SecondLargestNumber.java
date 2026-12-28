@@ -9,7 +9,7 @@ public class SecondLargestNumber {
         int arr[] = {1,4,5,6,7,5,4,3,4,5};
        Optional<Integer> num= Arrays.stream(arr).boxed().sorted(Comparator.comparing(Integer::intValue).reversed()).skip(1).findFirst();
         Optional<Integer> nums= Arrays.stream(arr).boxed().sorted(Comparator.reverseOrder()).skip(1).findFirst();
-        int i = Arrays.stream(arr).boxed().sorted(Comparator.comparing(Integer::intValue).reversed()).skip(1).findFirst().get().intValue();
+        int i = Arrays.stream(arr).boxed().sorted(Comparator.comparing(Integer::intValue).reversed()).skip(1).findFirst().get();
        System.out.println(i);
         int   max= Arrays.stream(arr).boxed().max(Integer::compareTo).get();
 

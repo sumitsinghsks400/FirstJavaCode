@@ -9,7 +9,8 @@ public class HelloThread  extends Thread{
 
         Thread t2= new Thread(Hello::sayHello);
         Thread t3= new Thread(Hello::sayHello);
-
+         Thread t4 = new Thread(new HelloThread1());
+         t4.start();
 
         t1.start();
         t2.start();

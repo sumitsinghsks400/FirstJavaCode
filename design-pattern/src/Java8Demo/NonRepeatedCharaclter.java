@@ -20,9 +20,12 @@ public class NonRepeatedCharaclter {
          //  map.put(chars, map.containsKey(chars) ? map.get(chars)+1:1);
 
        }
-     Character CC=  map.entrySet().stream().filter(aa->aa.getValue() ==1).findFirst().get().getKey();
+     Character CC=  map.entrySet().stream().filter(aa->aa.getValue() >1).findFirst().get().getKey();
        System.out.println(CC);
 
+        Character  cs = s.chars().mapToObj(a->(char)a).collect(Collectors.groupingBy(d->d,Collectors.counting())).entrySet()
+           .stream().filter(g->g.getValue() ==1).findFirst().get().getKey();
 
+        System.out.println(cs);
     }
 }
